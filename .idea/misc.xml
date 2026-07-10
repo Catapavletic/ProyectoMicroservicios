@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/comuna/pom.xml" />
+        <option value="$PROJECT_DIR$/evento/pom.xml" />
+        <option value="$PROJECT_DIR$/region/pom.xml" />
+        <option value="$PROJECT_DIR$/ms-pago/ms-pago/pom.xml" />
+        <option value="$PROJECT_DIR$/usuario/pom.xml" />
+        <option value="$PROJECT_DIR$/ms-pedido/ms-pedido/pom.xml" />
+        <option value="$PROJECT_DIR$/ms-cliente/ms-cliente/pom.xml" />
+        <option value="$PROJECT_DIR$/../gateway/pom.xml" />
+        <option value="$PROJECT_DIR$/gateway/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_17" project-jdk-name="homebrew-17" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>
